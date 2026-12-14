@@ -73,6 +73,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initRevealAnimations();
   initProjectFilters();
   initProjectModal();
+  initHireModal();
   initCopyButtons();
   initContactForm();
 
@@ -230,6 +231,50 @@ function initProjectModal() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
   });
+}
+
+/* ---------- Hire Me Modal ---------- */
+function initHireModal() {
+  const openBtn = document.getElementById("hireMeBtn");
+  const modal = document.getElementById("hireModal");
+  const closeBtn = document.getElementById("closeHireModal");
+  const goToFormBtn = document.getElementById("hireGoToForm");
+  if (!openBtn || !modal || !closeBtn) return;
+
+  const openModal = () => {
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  };
+
+  const closeModal = () => {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  };
+
+  openBtn.addEventListener("click", openModal);
+  closeBtn.addEventListener("click", closeModal);
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && modal.classList.contains("open")) closeModal();
+  });
+
+  if (goToFormBtn) {
+    goToFormBtn.addEventListener("click", () => {
+      closeModal();
+      const contactForm = document.getElementById("contactForm");
+      const nameInput = document.getElementById("senderName");
+      if (contactForm) {
+        contactForm.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      if (nameInput) {
+        setTimeout(() => nameInput.focus(), 350);
+      }
+    });
+  }
 }
 
 /* ---------- Copy Email Buttons ---------- */
