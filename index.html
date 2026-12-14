@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khairul Amin — Software Engineer | Mobile &amp; Backend Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Khairul Amin — Software Engineer specializing in Android (Kotlin), Python FastAPI backends, real-time FCM/API systems, and modern web applications."
+  />
+  <meta property="og:title" content="Khairul Amin — Software Engineer Portfolio" />
+  <meta
+    property="og:description"
+    content="Mobile, Backend & Full-Stack Software Engineer building reliable real-time applications and scalable APIs."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Glow -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Khairul Amin Home">
+        <span class="brand-mark">KA</span>
+        <span class="brand-text">Khairul Amin</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="icon-btn"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle dark and light theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
+
+        <button
+          class="icon-btn menu-btn"
+          id="menuToggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>Open to Full-Time Software Engineering Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Khairul Amin</span>.<br />
+            I build reliable mobile &amp; backend systems.
+          </h1>
+
+          <p class="hero-subtitle">
+            Computer Science graduate &amp; Software Engineering Intern focused on
+            <strong>Android (Kotlin / Jetpack Compose)</strong>,
+            <strong>Python FastAPI</strong>, real-time messaging architectures, and
+            full-stack web applications that solve real operational problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="resume.pdf" class="btn btn-secondary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.08 11.08 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M8.34 17V10.67H6.24V17H8.34M7.29 9.8A1.22 1.22 0 1 0 7.29 7.36 1.22 1.22 0 0 0 7.29 9.8M17.76 17V13.48C17.76 11.6 16.75 10.5 15.17 10.5A2.25 2.25 0 0 0 13.15 11.61V10.67H11.06C11.09 11.27 11.06 17 11.06 17H13.15V13.46C13.15 13.27 13.16 13.08 13.22 12.95A1.14 1.14 0 0 1 14.3 12.18C15.05 12.18 15.67 12.75 15.67 13.6V17H17.76Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <button type="button" class="social-chip" id="copyEmailHero" data-email="khairulamin@example.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span>Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Hero Code / Profile Card -->
+        <div class="hero-visual reveal">
+          <div class="profile-card">
+            <div class="window-bar">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="window-title">khairul_amin.profile.json</span>
+            </div>
+            <pre class="code-block"><code>{
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Khairul Amin"</span>,
+  <span class="tok-key">"role"</span>: <span class="tok-str">"Software Engineer"</span>,
+  <span class="tok-key">"location"</span>: <span class="tok-str">"Malaysia"</span>,
+  <span class="tok-key">"focus"</span>: [
+    <span class="tok-str">"Android (Kotlin &amp; Compose)"</span>,
+    <span class="tok-str">"FastAPI &amp; REST Microservices"</span>,
+    <span class="tok-str">"Real-Time FCM &amp; Webhooks"</span>,
+    <span class="tok-str">"React &amp; Full-Stack Web"</span>
+  ],
+  <span class="tok-key">"currently"</span>: <span class="tok-str">"Intern @ Secure LabX"</span>,
+  <span class="tok-key">"status"</span>: <span class="tok-bool">"available_for_hire"</span>
+}</code></pre>
+            <div class="profile-metrics">
+              <div class="metric">
+                <span class="metric-value">End-to-End</span>
+                <span class="metric-label">Mobile + API Delivery</span>
+              </div>
+              <div class="metric">
+                <span class="metric-value">Offline-First</span>
+                <span class="metric-label">Resilient Sync Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Engineering practical software from mobile UI to backend APIs</h2>
+          <p class="section-desc">
+            I'm a Computer Science student at <strong>Universiti Malaysia Terengganu (UMT)</strong> and
+            Software Engineering Intern at <strong>Secure LabX</strong>. I enjoy bridging mobile apps,
+            real-time alert systems, and clean backend APIs so teams can operate reliably even in challenging field conditions.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                <line x1="12" y1="18" x2="12.01" y2="18"></line>
+              </svg>
+            </div>
+            <h3>Mobile Engineering</h3>
+            <p>
+              Building production Android apps with Kotlin, Jetpack Compose, Hilt, Room, WorkManager
+              offline queues, and high-priority Firebase Cloud Messaging alerts.
+            </p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+              </svg>
+            </div>
+            <h3>Backend &amp; API Architecture</h3>
+            <p>
+              Designing clean RESTful gateways with Python FastAPI, SQLAlchemy, MySQL, API key security,
+              idempotent workflows, webhooks, and OpenAPI documentation.
+            </p>
+          </article>
+
+          <article class="card pillar-card reveal">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Full-Stack Web &amp; UI</h3>
+            <p>
+              Translating Figma designs into responsive React interfaces and integrating with Node.js / LoopBack
+              services for enterprise payroll and claim workflows.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Skills</span>
+          <h2 class="section-title">Tools &amp; technologies I work with</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card skill-group reveal">
+            <h3>Mobile Development</h3>
+            <div class="tag-list">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Android SDK</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">Firebase (FCM)</span>
+              <span class="tag">WorkManager</span>
+              <span class="tag">Room / Hilt</span>
+              <span class="tag">Retrofit / OkHttp</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Backend &amp; APIs</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">SQLAlchemy</span>
+              <span class="tag">Node.js / LoopBack</span>
+              <span class="tag">REST API Design</span>
+              <span class="tag">Webhooks</span>
+              <span class="tag">Swagger / OpenAPI</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Frontend &amp; Design</h3>
+            <div class="tag-list">
+              <span class="tag">React</span>
+              <span class="tag">JavaScript / TypeScript</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">Responsive UI</span>
+              <span class="tag">Figma</span>
+            </div>
+          </div>
+
+          <div class="card skill-group reveal">
+            <h3>Databases &amp; DevOps</h3>
+            <div class="tag-list">
+              <span class="tag">MySQL</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Linux / VPS</span>
+              <span class="tag">Cloudflare Tunnel</span>
+              <span class="tag">Postman</span>
+              <span class="tag">Android Studio</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-eyebrow">03 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="mobile">Mobile &amp; IoT</button>
+            <button class="filter-btn" type="button" data-filter="backend">Backend &amp; API</button>
+            <button class="filter-btn" type="button" data-filter="web">Full-Stack Web</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1 -->
+          <article class="card project-card reveal" data-category="mobile backend">
+            <div class="project-banner banner-indigo">
+              <span class="project-badge">Flagship Integration</span>
+              <div class="banner-arch">CCTV AI ➔ FastAPI ➔ FCM ➔ Android GEP</div>
+            </div>
+            <div class="project-body">
+              <h3>GuardExpert Pro ↔ CCTV Real-Time Alert System</h3>
+              <p>
+                End-to-end anomaly dispatch system connecting an external CCTV AI detector to Android guard
+                devices with guaranteed priority floating alerts and offline report queueing.
+              </p>
+              <div class="tag-list compact">
+                <span class="tag">Kotlin</span>
+                <span class="tag">Jetpack Compose</span>
+                <span class="tag">FCM</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">WorkManager</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn-link open-modal" type="button" data-project="gep-cctv">
+                  Read Case Study →
+                </button>
+                <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer" class="btn-link muted">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card reveal" data-category="backend">
+            <div class="project-banner banner-teal">
+              <span class="project-badge">Microservice Gateway</span>
+              <div class="banner-arch">REST API • Webhooks • Idempotent Offers</div>
+            </div>
+            <div class="project-body">
+              <h3>GEP Device Communication FastAPI Gateway</h3>
+              <p>
+                Standalone Python FastAPI + MySQL microservice implementing a 5-step guard polling,
+                offer dispatch, live update, and incident reporting workflow with API key authentication.
+              </p>
+              <div class="tag-list compact">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLAlchemy</span>
+                <span class="tag">Firebase Admin</span>
+                <span class="tag">OpenAPI</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn-link open-modal" type="button" data-project="fastapi-gateway">
+                  Read Case Study →
+                </button>
+                <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer" class="btn-link muted">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-banner banner-amber">
+              <span class="project-badge">Enterprise Web App</span>
+              <div class="banner-arch">Figma ➔ React UI ➔ LoopBack API</div>
+            </div>
+            <div class="project-body">
+              <h3>Payroll &amp; Employee Claim Module</h3>
+              <p>
+                Modernized employee claim submission and payroll administration interfaces by implementing
+                Figma-designed React UI components connected to a LoopBack backend.
+              </p>
+              <div class="tag-list compact">
+                <span class="tag">React</span>
+                <span class="tag">LoopBack</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">Figma</span>
+                <span class="tag">REST API</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn-link open-modal" type="button" data-project="payroll-claim">
+                  Read Case Study →
+                </button>
+                <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer" class="btn-link muted">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="card project-card reveal" data-category="web mobile">
+            <div class="project-banner banner-rose">
+              <span class="project-badge">Final Year Project</span>
+              <div class="banner-arch">SALPS • Academic Innovation</div>
+            </div>
+            <div class="project-body">
+              <h3>SALPS — Final Year Project</h3>
+              <p>
+                University Final Year Project developed at UMT FSKM. Update this description with your
+                exact SALPS problem statement, features, and outcomes.
+              </p>
+              <div class="tag-list compact">
+                <span class="tag">Full-Stack</span>
+                <span class="tag">Database Design</span>
+                <span class="tag">System Architecture</span>
+              </div>
+              <div class="project-footer">
+                <button class="btn-link open-modal" type="button" data-project="salps-fyp">
+                  Read Case Study →
+                </button>
+                <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer" class="btn-link muted">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Experience &amp; Education</span>
+          <h2 class="section-title">Career Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">2026 — Present</span>
+                <span class="timeline-badge">Internship</span>
+              </div>
+              <h3>Software Engineering Intern</h3>
+              <p class="timeline-org">Secure LabX (SLX)</p>
+              <ul class="timeline-list">
+                <li>Architected and built a standalone Python FastAPI + MySQL + FCM gateway integrating CCTV anomaly detection with GuardExpert Pro Android devices.</li>
+                <li>Implemented a guaranteed priority floating alert popup, live case update stream, and WorkManager offline sync queue in Kotlin &amp; Jetpack Compose.</li>
+                <li>Authored technical integration guides and API specifications for external CCTV developers.</li>
+                <li>Contributed to React + LoopBack payroll and employee claim module UI enhancements.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="card timeline-card">
+              <div class="timeline-meta">
+                <span class="timeline-date">2022 — 2026</span>
+                <span class="timeline-badge">Education</span>
+              </div>
+              <h3>Bachelor of Computer Science (Software Engineering)</h3>
+              <p class="timeline-org">Universiti Malaysia Terengganu (UMT) — FSKM</p>
+              <ul class="timeline-list">
+                <li>Focused on Software Architecture, Web &amp; Mobile Application Development, Database Systems, and Software Quality Assurance.</li>
+                <li>Completed Final Year Project (SALPS) and participated in innovation showcases (PamerKom).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">05 / Contact</span>
+            <h2 class="section-title">Let's build something reliable together</h2>
+            <p class="section-desc">
+              I'm actively looking for <strong>Software Engineer</strong>,
+              <strong>Android Developer</strong>, or <strong>Backend / Full-Stack Developer</strong> roles.
+              Feel free to reach out for opportunities, collaborations, or a quick chat.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <span class="contact-label">Email</span>
+                <div class="contact-value-row">
+                  <a href="mailto:khairulamin@example.com" class="contact-link">khairulamin@example.com</a>
+                  <button type="button" class="copy-mini" id="copyEmailContact" data-email="khairulamin@example.com">
+                    Copy
+                  </button>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Malaysia (Open to On-Site, Hybrid &amp; Remote)</span>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Profiles</span>
+                <div class="contact-socials">
+                  <a href="https://github.com/khairul-sudo" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                  <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Sarah Lim" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="sarah@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                placeholder="Tell me about the role or project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+            </button>
+            <p class="form-note" id="formNote">
+              Opens your email client by default — or connect Formspree in <code>script.js</code> for direct submissions.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Khairul Amin. Built with clean HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modalBadge">Case Study</span>
+          <h3 class="modal-title" id="modalTitle">Project Title</h3>
+        </div>
+        <button class="icon-btn" id="closeModal" type="button" aria-label="Close modal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
