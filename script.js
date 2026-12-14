@@ -3,7 +3,7 @@
    ============================================================ */
 
 // Update your email here (also update href/data-email in index.html)
-const CONTACT_EMAIL = "khairulamin@example.com";
+const CONTACT_EMAIL = "khairulamin240323@gmail.com";
 
 // Optional: Paste a Formspree endpoint (e.g. "https://formspree.io/f/xxxxxx")
 // Leave empty to use a clean mailto: fallback.
